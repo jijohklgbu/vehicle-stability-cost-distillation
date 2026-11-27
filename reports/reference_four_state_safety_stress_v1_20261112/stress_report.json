@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS_SAFETY_STRESS_EXECUTION",
+  "pairs": 200,
+  "scenario_count": 4,
+  "seeds_per_scenario": 50,
+  "filtered_intervention_samples": 0,
+  "filtered_positive_slack_samples": 0,
+  "filtered_violation_samples": 258,
+  "unfiltered_violation_samples": 258,
+  "comparisons": {
+    "minimum_normalized_margin": {
+      "pairs": 200,
+      "mean_difference_with_minus_without": 0.0,
+      "median_difference_with_minus_without": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_pair_fraction": 1.0
+    },
+    "violation_samples": {
+      "pairs": 200,
+      "mean_difference_with_minus_without": 0.0,
+      "median_difference_with_minus_without": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_pair_fraction": 1.0
+    },
+    "roll_rms_rad": {
+      "pairs": 200,
+      "mean_difference_with_minus_without": 0.0,
+      "median_difference_with_minus_without": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_pair_fraction": 1.0
+    },
+    "steering_rms_rad": {
+      "pairs": 200,
+      "mean_difference_with_minus_without": 0.0,
+      "median_difference_with_minus_without": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_pair_fraction": 1.0
+    },
+    "moment_rms_nm": {
+      "pairs": 200,
+      "mean_difference_with_minus_without": 0.0,
+      "median_difference_with_minus_without": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "identical_pair_fraction": 1.0
+    }
+  },
+  "claim_boundary": "The stress suite starts inside but near the declared state limits. A completed test is not evidence of safety benefit unless paired true-state outcomes improve."
+}
