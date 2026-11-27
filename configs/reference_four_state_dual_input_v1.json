@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "viadero2023_four_state_dual_input_v1",
+  "source": {
+    "title": "Event-Triggered Robust Path Tracking Control Considering Roll Stability under Network-Induced Delays for Autonomous Vehicles",
+    "doi": "10.1109/TITS.2023.3321415",
+    "scope": "four physical states retained from the cited six-state road-vehicle model"
+  },
+  "state_order": [
+    "beta_rad",
+    "yaw_rate_rad_s",
+    "roll_rad",
+    "roll_rate_rad_s"
+  ],
+  "input_order": [
+    "steering_rad",
+    "anti_roll_moment_nm"
+  ],
+  "measured_output_order": [
+    "yaw_rate_rad_s",
+    "roll_rate_rad_s"
+  ],
+  "parameters": {
+    "mass_kg": 650.0,
+    "yaw_inertia_kgm2": 1110.9,
+    "roll_inertia_kgm2": 520.0,
+    "front_axle_m": 1.42,
+    "rear_axle_m": 0.85,
+    "front_half_track_m": 0.78,
+    "rear_half_track_m": 0.75,
+    "cg_to_roll_center_m": 0.35,
+    "roll_stiffness_nm_rad": 31752.0,
+    "roll_damping_nms_rad": 7025.4,
+    "front_cornering_stiffness_n_rad": 30000.0,
+    "rear_cornering_stiffness_n_rad": 25000.0,
+    "gravity_mps2": 9.81,
+    "minimum_speed_mps": 5.0,
+    "maximum_speed_mps": 30.0
+  },
+  "audit_speeds_mps": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0],
+  "evidence_status": {
+    "matrix_implementation": "PASS_MATRIX_IMPLEMENTATION",
+    "controller_redesign": "NOT_RUN",
+    "inverse_cost_retraining": "NOT_RUN",
+    "carla_anti_roll_actuator": "NOT_IMPLEMENTED",
+    "new_performance_experiments": "NOT_RUN",
+    "legacy_results_valid_for_this_model": false
+  }
+}
