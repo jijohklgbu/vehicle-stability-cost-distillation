@@ -1,0 +1,55 @@
+{
+  "recovery_report_sha256": "24e6a20e7aafcaa54ca21d4f55d21223607b73e5e0ab04d23c96324512b7d09b",
+  "noise_level": 0.005,
+  "noise_seed": 20262120,
+  "runs": 360,
+  "pairs_per_comparison": 120,
+  "method_means": {
+    "designed": {
+      "roll_rms_rad": 0.0075211523736869595,
+      "minimum_normalized_margin": 0.6409339321514067,
+      "steering_rms_rad": 0.005475903935429858,
+      "moment_rms_nm": 42.0845891464912
+    },
+    "stationarity": {
+      "roll_rms_rad": 0.00752115237368713,
+      "minimum_normalized_margin": 0.6409339321514068,
+      "steering_rms_rad": 0.00547590393542997,
+      "moment_rms_nm": 42.084589146449694
+    },
+    "stationarity_noisy": {
+      "roll_rms_rad": 0.007520991926276499,
+      "minimum_normalized_margin": 0.6409340997325043,
+      "steering_rms_rad": 0.005476586936879102,
+      "moment_rms_nm": 42.07207119849675
+    }
+  },
+  "mean_difference_from_designed": {
+    "stationarity": {
+      "roll_rms_rad": 1.7140513545547502e-16,
+      "minimum_normalized_margin": 8.511709855459534e-17,
+      "steering_rms_rad": 1.121968548160416e-16,
+      "moment_rms_nm": -4.149195061605345e-11
+    },
+    "stationarity_noisy": {
+      "roll_rms_rad": -1.6044741046073098e-07,
+      "minimum_normalized_margin": 1.675810976079865e-07,
+      "steering_rms_rad": 6.830014492446347e-07,
+      "moment_rms_nm": -0.012517947994431762
+    }
+  },
+  "max_absolute_difference_from_designed": {
+    "stationarity": {
+      "roll_rms_rad": 5.221517662690189e-16,
+      "minimum_normalized_margin": 5.551115123125783e-16,
+      "steering_rms_rad": 4.0592529337857286e-16,
+      "moment_rms_nm": 1.021192019834416e-10
+    },
+    "stationarity_noisy": {
+      "roll_rms_rad": 4.3325885214478416e-07,
+      "minimum_normalized_margin": 1.0666218743793365e-06,
+      "steering_rms_rad": 2.0535947378007985e-06,
+      "moment_rms_nm": 0.04048613169476312
+    }
+  }
+}
