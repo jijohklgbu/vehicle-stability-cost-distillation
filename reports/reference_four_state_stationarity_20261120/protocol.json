@@ -1,0 +1,40 @@
+{
+  "feature_order": [
+    "sideslip",
+    "yaw_rate",
+    "roll_angle",
+    "roll_rate",
+    "lateral_acceleration",
+    "steering_effort",
+    "anti_roll_moment_effort"
+  ],
+  "training_speeds_mps": [
+    5,
+    15,
+    30
+  ],
+  "heldout_speeds_mps": [
+    10,
+    20,
+    25
+  ],
+  "single_speed_ablation_mps": 15,
+  "base_training_seed": 20261120,
+  "base_heldout_seed": 20261220,
+  "noise_trials_per_profile_and_level": 20,
+  "noise_fraction_of_training_channel_rms": [
+    0.001,
+    0.005
+  ],
+  "analysis_cornering_stiffness_ratio_in_mismatch": 0.95,
+  "episodes_per_profile_speed": 12,
+  "samples_per_episode": 120,
+  "sample_period_s": 0.01,
+  "acceptance": {
+    "nominal_l1_max": 1e-08,
+    "nominal_action_relative_rms_max": 1e-08,
+    "noise_0.001_l1_p95_max": 0.1,
+    "noise_0.001_action_rms_p95_max": 0.1
+  },
+  "scope": "Known dynamics, exact continuous fixed-speed expert, nominal full-state input logs. No rate limiter, safety projection, or actuator transfer in the recovery benchmark."
+}
