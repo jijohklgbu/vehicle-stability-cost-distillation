@@ -1,0 +1,7 @@
+﻿speed_mps,finite,controllability_rank,observability_rank,open_loop_spectral_abscissa
+5.0,True,4,4,-5.315754428710095
+10.0,True,4,4,-2.798632140565143
+15.0,True,4,4,-0.46322420746411613
+20.0,True,4,4,0.6884371250462777
+25.0,True,4,4,1.3940001741293653
+30.0,True,4,4,1.872513056547696
