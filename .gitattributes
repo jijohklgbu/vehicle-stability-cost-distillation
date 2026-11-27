@@ -1,0 +1,3 @@
+# Preserve exact bytes for archived evidence and the source hashes it records.
+*.py -text
+reports/** -text
