@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "viadero2023_four_state_dual_input_v1",
+  "dataset_scope": "computational full-state expert and model counterfactuals only",
+  "episodes": 180,
+  "candidate_count_per_episode": 9,
+  "split_pair_counts": {
+    "train": 972,
+    "validation": 324,
+    "test": 324
+  },
+  "feature_order": [
+    "sideslip",
+    "yaw_rate",
+    "roll_angle",
+    "roll_rate",
+    "lateral_acceleration",
+    "steering_effort",
+    "anti_roll_moment_effort"
+  ],
+  "designed_weights_evaluator_only": [
+    0.18,
+    0.12,
+    0.22,
+    0.08,
+    0.2,
+    0.1,
+    0.1
+  ],
+  "learned_weights": [
+    3.81716911557299e-09,
+    5.3614706541943445e-09,
+    3.4626357047447446e-09,
+    2.6929719716102307e-09,
+    0.9999999789630436,
+    2.583668733386525e-09,
+    3.1190401133993557e-09
+  ],
+  "weight_cosine_similarity": 0.4975186022641764,
+  "fit": {
+    "loss": 0.43890166779218115,
+    "success": true,
+    "iterations": 13,
+    "initialization_seed": 131,
+    "gradient_norm": 6.231996634073476e-10
+  },
+  "metrics": {
+    "train": {
+      "learned": {
+        "count": 972,
+        "pairwise_accuracy": 0.8775720164609053,
+        "tie_rate": 0.0,
+        "mean_margin": 1763.3658819213342,
+        "median_margin": 0.01048098322980607,
+        "p05_margin": -0.00045538452563822677
+      },
+      "designed": {
+        "count": 972,
+        "pairwise_accuracy": 0.9917695473251029,
+        "tie_rate": 0.0,
+        "mean_margin": 525.1971469074352,
+        "median_margin": 0.005425598879572325,
+        "p05_margin": 2.9160843449509795e-05
+      },
+      "uniform": {
+        "count": 972,
+        "pairwise_accuracy": 0.9320987654320988,
+        "tie_rate": 0.0,
+        "mean_margin": 416.1807013084616,
+        "median_margin": 0.004758349287410852,
+        "p05_margin": -2.8273915219772532e-05
+      }
+    },
+    "validation": {
+      "learned": {
+        "count": 324,
+        "pairwise_accuracy": 0.8981481481481481,
+        "tie_rate": 0.0,
+        "mean_margin": 79.99806362078856,
+        "median_margin": 0.012828617293503463,
+        "p05_margin": -0.0002301707035012181
+      },
+      "designed": {
+        "count": 324,
+        "pairwise_accuracy": 0.9969135802469136,
+        "tie_rate": 0.0,
+        "mean_margin": 24.72838957242454,
+        "median_margin": 0.006045510362362179,
+        "p05_margin": 3.173147465218232e-05
+      },
+      "uniform": {
+        "count": 324,
+        "pairwise_accuracy": 0.9537037037037037,
+        "tie_rate": 0.0,
+        "mean_margin": 19.66825853707037,
+        "median_margin": 0.00538666094856552,
+        "p05_margin": 5.228406496596841e-06
+      }
+    },
+    "test": {
+      "learned": {
+        "count": 324,
+        "pairwise_accuracy": 0.8888888888888888,
+        "tie_rate": 0.0,
+        "mean_margin": 764.0590053021857,
+        "median_margin": 0.014196142063266783,
+        "p05_margin": -0.0001737418476312549
+      },
+      "designed": {
+        "count": 324,
+        "pairwise_accuracy": 0.9845679012345679,
+        "tie_rate": 0.0,
+        "mean_margin": 236.1419777177534,
+        "median_margin": 0.006598373066014847,
+        "p05_margin": 1.9789982798773394e-05
+      },
+      "uniform": {
+        "count": 324,
+        "pairwise_accuracy": 0.9320987654320988,
+        "tie_rate": 0.0,
+        "mean_margin": 189.1902013415031,
+        "median_margin": 0.0055995840667132,
+        "p05_margin": -1.0464171306469008e-05
+      }
+    }
+  },
+  "random_test_pairwise_accuracy": {
+    "mean": 0.9239197530864198,
+    "minimum": 0.8827160493827161,
+    "maximum": 0.9783950617283951
+  },
+  "identifiability": {
+    "singular_values": [
+      1026274.8524260832,
+      2245.5212658735886,
+      1480.8467359600859,
+      66.62338762964205,
+      14.508262558133197,
+      0.16415896181597597,
+      0.020485920412845478
+    ],
+    "effective_rank_default_tolerance": 7,
+    "condition_number": 50096594.72183483,
+    "feature_difference_correlation": [
+      [
+        1.0,
+        0.9999851376333817,
+        0.9986019125304559,
+        0.9999002032692973,
+        0.9999867078127842,
+        0.05380106338392041,
+        -0.02987972076299864
+      ],
+      [
+        0.9999851376333817,
+        1.0,
+        0.998435117390258,
+        0.9999561116948963,
+        0.9999809305960876,
+        0.05307648171426824,
+        -0.029685051232703836
+      ],
+      [
+        0.9986019125304562,
+        0.9984351173902581,
+        0.9999999999999999,
+        0.9983422018118947,
+        0.9983239509738416,
+        0.06056373227528641,
+        -0.03181806953417322
+      ],
+      [
+        0.9999002032692974,
+        0.9999561116948963,
+        0.9983422018118946,
+        1.0,
+        0.9998873983445848,
+        0.05196067992479942,
+        -0.02933461848516156
+      ],
+      [
+        0.9999867078127843,
+        0.9999809305960877,
+        0.9983239509738417,
+        0.9998873983445847,
+        1.0,
+        0.05326065366650451,
+        -0.02971548808532153
+      ],
+      [
+        0.05380106338392042,
+        0.05307648171426823,
+        0.06056373227528641,
+        0.05196067992479943,
+        0.053260653666504516,
+        1.0,
+        -0.2439917154041598
+      ],
+      [
+        -0.02987972076299864,
+        -0.029685051232703832,
+        -0.03181806953417322,
+        -0.029334618485161564,
+        -0.02971548808532153,
+        -0.2439917154041598,
+        1.0
+      ]
+    ],
+    "bootstrap_replicates": 100,
+    "bootstrap_weight_ci95": [
+      [
+        3.101960838380781e-09,
+        1.2298309675008925e-08
+      ],
+      [
+        5.247273258100748e-09,
+        2.6900902820340367e-08
+      ],
+      [
+        8.812693906403858e-10,
+        5.676442756176073e-09
+      ],
+      [
+        3.6027327607430485e-11,
+        4.7208030733423435e-09
+      ],
+      [
+        0.9999999576135796,
+        0.9999999819066132
+      ],
+      [
+        2.7972050190139912e-11,
+        4.56183646735002e-09
+      ],
+      [
+        9.569593959454996e-11,
+        5.138365278108508e-09
+      ]
+    ]
+  },
+  "evidence_boundary": "The designed weights are used only for evaluator diagnostics. The learned weights are fitted from the declared expert-versus-counterfactual assumption; no claim of unique latent-cost recovery is made."
+}
