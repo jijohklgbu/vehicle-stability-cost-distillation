@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "viadero2023_four_state_dual_input_v1",
+  "augmented_state": "[plant state; observer state]",
+  "speed_nodes_mps": [
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0
+  ],
+  "profiles": {
+    "designed": {
+      "cross_pair_count": 36,
+      "unstable_cross_pairs": 5,
+      "worst_cross_pair_spectral_abscissa": 1.6887882540365025,
+      "common_quadratic": {
+        "solver": "CLARABEL",
+        "solver_status": "infeasible",
+        "objective_alpha": null,
+        "certificate_pass": false
+      }
+    },
+    "uniform": {
+      "cross_pair_count": 36,
+      "unstable_cross_pairs": 5,
+      "worst_cross_pair_spectral_abscissa": 1.7023720926351569,
+      "common_quadratic": {
+        "solver": "CLARABEL",
+        "solver_status": "infeasible",
+        "objective_alpha": null,
+        "certificate_pass": false
+      }
+    },
+    "learned": {
+      "cross_pair_count": 36,
+      "unstable_cross_pairs": 3,
+      "worst_cross_pair_spectral_abscissa": 1.1444102830206067,
+      "common_quadratic": {
+        "solver": "CLARABEL",
+        "solver_status": "infeasible",
+        "objective_alpha": null,
+        "certificate_pass": false
+      }
+    }
+  },
+  "status": "NO_COMMON_CERTIFICATE_FOR_ALL_PROFILES",
+  "scope": "Common quadratic search over 36 frozen plant-gain cross pairs per profile. It excludes actuator saturation, the safety projection, disturbances, sampling, and CARLA."
+}
