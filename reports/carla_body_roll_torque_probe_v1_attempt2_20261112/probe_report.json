@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "status": "FAIL_BODY_TORQUE_PROXY_ADMISSION",
+  "client_version": "0.9.16",
+  "server_version": "0.9.16",
+  "map": "Carla/Maps/Town06",
+  "blueprint": "vehicle.tesla.model3",
+  "spawn_index": 0,
+  "dt_s": 0.025,
+  "pulse_s": 1.0,
+  "recovery_s": 1.5,
+  "repetitions": 3,
+  "amplitudes_nm": [
+    2000.0,
+    5000.0,
+    10000.0
+  ],
+  "pulse_count": 18,
+  "sign_consistency_rate": 0.0,
+  "positive_command_count": 9,
+  "negative_command_count": 9,
+  "monotone_mean_peak_response": true,
+  "amplitude_groups": {
+    "2000.0": {
+      "mean_peak_abs_roll_change_deg": 0.000184460273279304,
+      "std_peak_abs_roll_change_deg": 0.00012106466964224963,
+      "count": 6
+    },
+    "5000.0": {
+      "mean_peak_abs_roll_change_deg": 0.00018660296639912607,
+      "std_peak_abs_roll_change_deg": 5.007237154343636e-05,
+      "count": 6
+    },
+    "10000.0": {
+      "mean_peak_abs_roll_change_deg": 0.0003550026046165537,
+      "std_peak_abs_roll_change_deg": 1.6822490364617346e-05,
+      "count": 6
+    }
+  },
+  "evidence_boundary": "CARLA add_torque applies an external body torque about the vehicle's instantaneous forward axis. The API exposes no wheel-resolved suspension force or applied-torque sensor. Passing this probe admits an equivalent body-roll-torque proxy only, not a validated active-suspension actuator."
+}
