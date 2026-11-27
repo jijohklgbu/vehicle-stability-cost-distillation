@@ -1,0 +1,343 @@
+{
+  "statistical_unit": "paired scenario-seed run",
+  "bootstrap_replicates": 10000,
+  "multiplicity_family": "four primary metrics by six baselines",
+  "comparisons": [
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "steering_only_observer",
+      "pairs": 120,
+      "mean_difference": 8.881360381064141e-05,
+      "median_difference": 8.012911222868464e-05,
+      "ci95": [
+        6.985089912728688e-05,
+        0.0001083964423609981
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "uniform_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.0003528477026296794,
+      "median_difference": 0.00023335562992375354,
+      "ci95": [
+        0.0002922576445366639,
+        0.0004144920623497029
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "random_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.00019033639415823067,
+      "median_difference": 0.00019107670005870945,
+      "ci95": [
+        0.00011798932971504624,
+        0.00026387045435368524
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "designed_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.00046429479977249457,
+      "median_difference": 0.0003195638808512662,
+      "ci95": [
+        0.0003958755306110147,
+        0.0005354803274246594
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "learned_dual_no_safety",
+      "pairs": 120,
+      "mean_difference": 0.0,
+      "median_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_flip_p_raw": 1.0,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "metric": "roll_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "privileged_designed_full_state",
+      "pairs": 120,
+      "mean_difference": 0.0007561777252428739,
+      "median_difference": 0.0006153824242644927,
+      "ci95": [
+        0.0007064149128048176,
+        0.0008086022147456642
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "steering_only_observer",
+      "pairs": 120,
+      "mean_difference": -0.0031094831562004746,
+      "median_difference": -0.0001267171111966614,
+      "ci95": [
+        -0.00422921062591647,
+        -0.0020508032944712095
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "uniform_dual_observer",
+      "pairs": 120,
+      "mean_difference": -0.0039661416014785695,
+      "median_difference": -0.00028850788521017634,
+      "ci95": [
+        -0.005258742647315622,
+        -0.0027533748115504395
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "random_dual_observer",
+      "pairs": 120,
+      "mean_difference": -0.0033259995606295502,
+      "median_difference": -0.00014412902615651424,
+      "ci95": [
+        -0.004572104429210765,
+        -0.002168076752715255
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "designed_dual_observer",
+      "pairs": 120,
+      "mean_difference": -0.0034675011469826526,
+      "median_difference": -0.00024312123821801368,
+      "ci95": [
+        -0.004579668504188033,
+        -0.0024471963455875274
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "learned_dual_no_safety",
+      "pairs": 120,
+      "mean_difference": 0.0,
+      "median_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_flip_p_raw": 1.0,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "metric": "minimum_normalized_margin",
+      "complete": "learned_dual_safety",
+      "baseline": "privileged_designed_full_state",
+      "pairs": 120,
+      "mean_difference": 0.0016880005791904905,
+      "median_difference": 0.0,
+      "ci95": [
+        0.0009614701650457575,
+        0.002500089890777997
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "steering_only_observer",
+      "pairs": 120,
+      "mean_difference": 0.003655910314226186,
+      "median_difference": 0.002843951185079351,
+      "ci95": [
+        0.003099774782540696,
+        0.004250642032283077
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "uniform_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.003881005697181303,
+      "median_difference": 0.0030210867032795705,
+      "ci95": [
+        0.0033014412105770484,
+        0.004489755425365506
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "random_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.0031607599092691617,
+      "median_difference": 0.0026583671769127007,
+      "ci95": [
+        0.002695099965133301,
+        0.0036527725903409383
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "designed_dual_observer",
+      "pairs": 120,
+      "mean_difference": 0.0036802542830834005,
+      "median_difference": 0.0028739117319826818,
+      "ci95": [
+        0.0031314715799769686,
+        0.004274151045390669
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "learned_dual_no_safety",
+      "pairs": 120,
+      "mean_difference": 0.0,
+      "median_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_flip_p_raw": 1.0,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "metric": "steering_rms_rad",
+      "complete": "learned_dual_safety",
+      "baseline": "privileged_designed_full_state",
+      "pairs": 120,
+      "mean_difference": 0.004185175958831772,
+      "median_difference": 0.0030543614967880146,
+      "ci95": [
+        0.0033728843878097266,
+        0.005063205561903247
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "steering_only_observer",
+      "pairs": 120,
+      "mean_difference": 23.07986192942075,
+      "median_difference": 16.632373318701497,
+      "ci95": [
+        19.20467718934404,
+        27.33350258648077
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "uniform_dual_observer",
+      "pairs": 120,
+      "mean_difference": -5.782267450297292,
+      "median_difference": -3.643336677266039,
+      "ci95": [
+        -7.451076126851801,
+        -4.176443217497975
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "random_dual_observer",
+      "pairs": 120,
+      "mean_difference": -62.08388485054935,
+      "median_difference": -47.09863987794999,
+      "ci95": [
+        -70.84762731671023,
+        -53.92019640471105
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "designed_dual_observer",
+      "pairs": 120,
+      "mean_difference": -19.004727217070435,
+      "median_difference": -11.756441071749174,
+      "ci95": [
+        -22.59370681550975,
+        -15.574157738478773
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "learned_dual_no_safety",
+      "pairs": 120,
+      "mean_difference": 0.0,
+      "median_difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "sign_flip_p_raw": 1.0,
+      "holm_adjusted_p": 1.0
+    },
+    {
+      "metric": "moment_rms_nm",
+      "complete": "learned_dual_safety",
+      "baseline": "privileged_designed_full_state",
+      "pairs": 120,
+      "mean_difference": -95.9553020909743,
+      "median_difference": -92.1916333435547,
+      "ci95": [
+        -100.4110919328779,
+        -91.63433026253627
+      ],
+      "sign_flip_p_raw": 9.999000099990002e-05,
+      "holm_adjusted_p": 0.0023997600239976003
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "viadero2023_four_state_dual_input_v1",
+  "dt_s": 0.01,
+  "seeds_per_scenario": 20,
+  "scenario_count": 6,
+  "method_count": 7,
+  "expected_runs": 840,
+  "methods": [
+    "steering_only_observer",
+    "uniform_dual_observer",
+    "random_dual_observer",
+    "designed_dual_observer",
+    "learned_dual_no_safety",
+    "learned_dual_safety",
+    "privileged_designed_full_state"
+  ],
+  "learned_weights": [
+    3.81716911557299e-09,
+    5.3614706541943445e-09,
+    3.4626357047447446e-09,
+    2.6929719716102307e-09,
+    0.9999999789630436,
+    2.583668733386525e-09,
+    3.1190401133993557e-09
+  ],
+  "designed_weights": [
+    0.18,
+    0.12,
+    0.22,
+    0.08,
+    0.2,
+    0.1,
+    0.1
+  ],
+  "uniform_weights": [
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285,
+    0.14285714285714285
+  ],
+  "random_weights_seed_4107": [
+    0.11772838917796914,
+    0.07378646854862267,
+    0.008238850674664485,
+    0.3567252514823168,
+    0.4135839665172535,
+    0.015621069538085602,
+    0.01431600406108777
+  ],
+  "evidence_boundary": "linear source-derived plant only; no CARLA or physical active-suspension claim"
+}
